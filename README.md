@@ -18,7 +18,7 @@ services:
   # ... your existing services ...
 
   entrypoint:
-    image: ghcr.io/clemenselfein/openmower-entrypoint:latest
+    image: ghcr.io/xtech/web-openmower-entrypoint:latest
     ports:
       - "80:80"
     volumes:
